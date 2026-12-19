@@ -81,16 +81,46 @@ body {
   background-color: rgb(193, 191, 39); 
 }
 
+.storybtn {
+  /*Layout & Alignment */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  max-width:fit-content;  
+  /* Sizing & Spacing */
+  padding: 15px 15px;
+  min-height: 40; /* Accessible minimum tap target size */
+  
+  /* Typography */
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  
+  /* Aesthetics */
+  background-color: rgb(248, 246, 141); /* Primary color */
+  color: rgb(116, 9, 47);            /* Text color */
+  border: none;              /* Removes harsh native browser border */
+  border-radius: 10px;        /* Smooth rounded corners */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  
+  /* Interaction */
+  cursor: pointer;
+}
+
+/* Hover State: When a mouse pointer rolls over it */
+.storybtn:hover {
+  background-color: rgb(193, 191, 39); 
+}
+
 img {
   float: right;
   border: 10px dotted #f47b7b;
 }
 
 h1 {
-    padding: 25px 25px 25px 25px;
     font-size: 45px;
+    padding: 25px 25px 25px 25px;
 }
- /* FIX TEXT ALIGHTMENT FOR THE HEADERS*/
 
 h2 {
     font-size: 25px;
